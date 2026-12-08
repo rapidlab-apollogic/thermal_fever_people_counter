@@ -1,3 +1,7 @@
+<p float="left">
+  <a href="https://rapidlab.io/" target="_blank"><img src="https://rapidlab.io/wp-content/uploads/2023/12/logo_rapidlab.svg" width="160" alt="Rapidlab logo"></a>
+</p>
+
 # 🛠 Thermal Fever People Detection
 
 Real-time detection of elevated body temperature from a thermal camera, running on an NVIDIA Jetson Nano.
@@ -39,7 +43,7 @@ data portal: [dane.gov.pl](https://dane.gov.pl/pl/dataset/4701,wykrywanie-osob-z
 |------|----------|
 | `src/` | Python application |
 | `src/config/config.py` | Paths, detector, tracker and fuzzy-model parameters |
-| `models/` | YOLOv5 face weights (`*.pt`), TensorRT engines (`*.engine`) and the TensorRT YOLO layer plugin (`libmyplugins.so`) |
+| `models/` | Face model weights |
 | `services/` | systemd unit files |
 | `thermal_expert` | Camera grabber binary (aarch64) |
 
