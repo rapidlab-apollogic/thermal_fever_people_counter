@@ -1,0 +1,43 @@
+# MODEL
+PLUGIN_LIBRARY = "models/libmyplugins.so"
+ENGINE_FILE_PATH = "models/face_trtx.engine"
+
+# DETECTOR
+CONF_TH = 0.65
+IOU_TH = 0.3
+
+# TRACKER
+MAX_AGE = 5
+MIN_HITS=2
+IOU_TH=0.3
+
+# FUZZY
+REGIONS = [0.3333, 0.6667, 1.0]
+COLORS = {"normal": (0,255,0), "elevated": (0,100,255), "fever": (0,0,255), "unknown": (255,0,0)}
+
+HISTORY = 50
+MIN_FACES_TO_KEEP = 5
+REFRESH_TIME = 60
+
+# CROP VALIDATION
+CV_VAL = True
+CV_SIZE = (40, 200) # RANGE OF REQUIRED SIZE (DIAMETER) TO BE PROCESSED
+CV_TEMP = (28.0, 45.0) # HUMAN TEMPERATURE RANGE
+
+MODEL_RESOLUTION = 10
+
+### LOGGER ###
+DEBUG_LOG_LOCATION = '/tmp/fevercounter/logs/'
+DEBUG_LOG_MAX_BYTES = 5 # MB
+DEBUG_LOG_BACKUP_COUNT = 5
+
+ERROR_LOG_MAX_BYTES = 2 # MB
+ERROR_LOG_LOCATION = "" # path to provide
+ERROR_LOG_BACKUP_COUNT = 3
+
+# FLAGS
+DEBUG = False
+
+# ARCHIVE
+ARCHIVE_IMAGES_PATH = "" # path to provide
+

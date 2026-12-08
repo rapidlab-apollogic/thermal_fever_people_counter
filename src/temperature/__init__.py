@@ -1,0 +1,1 @@
+from .fuzzy_manager import FuzzyDetector

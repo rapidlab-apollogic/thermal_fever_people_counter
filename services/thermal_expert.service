@@ -1,0 +1,10 @@
+[Unit]
+Description=NCBIR Thermal Expert cam service
+After=network.target
+
+[Service]
+ExecStart=<project_path>/fever/thermal_expert
+Environment="LD_LIBRARY_PATH=/usr/local/lib"
+
+[Install]
+WantedBy=multi-user.target

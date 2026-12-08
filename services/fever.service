@@ -1,0 +1,10 @@
+[Unit]
+Description=People Thermal Fever service
+After=network.target
+
+[Service]
+WorkingDirectory=<project_path>/fever/src
+ExecStart=<python_env_path> main.py
+
+[Install]
+WantedBy=multi-user.target
